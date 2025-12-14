@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>dec to hexa</title>
+</head>
+
+<body>
+    <script>
+        let num = prompt("Enter the decimal value:");
+        num = parseInt(num);
+        const hexvalue = ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9", "A", "B", "C", "D", "E", "F"];
+        result = "";
+        while (num > 0) {
+            digit = num % 16;
+            result = hexvalue[digit] + result;
+            num = Math.floor(num / 16);
+        }
+
+        console.log(result);
+    </script>
+</body>
+
+</html>

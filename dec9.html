@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Window object</title>
+    <link rel="stylesheet" href="./styles.css" />
+</head>
+
+<body>
+    <p id="id">Hello this is paragraph</p>
+    <p class="class">lkdfja;lkdfj;alskdjf;lksdj;zlkdjf;alkdjf;l</p>
+    <p name="name-attr">Using Name Attribute</p>
+    <script>
+        // const a1
+        const data = document.getElementsByTagName("p");
+        const id = document.getElementById("id");
+        const usingClass = document.getElementsByClassName("class");
+        const name = document.getElementsByName("name-attr");
+        const query = document.querySelectorAll("p");
+
+        usingClass[0].classList.add("bg-color");
+        id.classList.add("bg-color");
+        // Adding elements dynamically HTMLCollection
+        const tag = document.createElement("h1");
+        document.body.appendChild(tag);
+        const domElement = document.getElementsByTagName("h1");
+        console.log(domElement);
+        domElement[0].innerText = "Hello there";
+        // ------------------------------------------
+        // NodeList
+        let items = document.querySelectorAll("p");
+        console.log(items.length);
+        document.body.appendChild(document.createElement("p")).className = "item";
+        console.log(items.length);
+
+        // console.log(query);
+        // console.log(usingClass);
+        // console.log(data);
+        // console.log(id);
+        // console.log(name);
+    </script>
+</body>
+
+</html>

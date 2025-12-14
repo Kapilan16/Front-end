@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+
+
+
+<!-- this is error -->
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+        <link rel="stylesheet" href="./task12.css" />
+
+</head>
+
+<body class="body_tag">
+
+    <p>Hey Machaan Repeat</p>
+
+
+    <script>
+        try {
+            let colour = prompt("Enter a colour:");
+
+            const colourset = ["red", "blue", "green", "yellow"];
+
+            if (typeof colour !== "string" || !colourset.includes(colour.toLowerCase())) {
+                throw new Error("Invalid colour");
+            }
+            usingClass[0].classList.add("bg-color");
+
+        }
+        catch (error) {
+            console.error(error.message);
+        }
+
+
+
+    </script>
+</body>
+
+</html>

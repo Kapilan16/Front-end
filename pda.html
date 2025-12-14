@@ -1,0 +1,81 @@
+<svg viewBox="0 0 900 400" xmlns="http://www.w3.org/2000/svg">
+  <!-- Define arrow marker -->
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <polygon points="0 0, 10 3, 0 6" fill="#333" />
+    </marker>
+  </defs>
+  
+  <!-- Title -->
+  <text x="450" y="30" font-size="18" font-weight="bold" text-anchor="middle" fill="#2c3e50">
+    PDA for L = {a^m b^(n+m) c^m | m,n ≥ 1}
+  </text>
+  
+  <!-- States -->
+  <!-- q0 -->
+  <circle cx="100" cy="200" r="35" fill="#e3f2fd" stroke="#1976d2" stroke-width="2"/>
+  <text x="100" y="205" font-size="16" text-anchor="middle" font-weight="bold">q₀</text>
+  
+  <!-- q1 -->
+  <circle cx="280" cy="200" r="35" fill="#e3f2fd" stroke="#1976d2" stroke-width="2"/>
+  <text x="280" y="205" font-size="16" text-anchor="middle" font-weight="bold">q₁</text>
+  
+  <!-- q2 -->
+  <circle cx="460" cy="200" r="35" fill="#e3f2fd" stroke="#1976d2" stroke-width="2"/>
+  <text x="460" y="205" font-size="16" text-anchor="middle" font-weight="bold">q₂</text>
+  
+  <!-- q3 -->
+  <circle cx="640" cy="200" r="35" fill="#e3f2fd" stroke="#1976d2" stroke-width="2"/>
+  <text x="640" y="205" font-size="16" text-anchor="middle" font-weight="bold">q₃</text>
+  
+  <!-- q4 (final state) -->
+  <circle cx="800" cy="200" r="35" fill="#c8e6c9" stroke="#388e3c" stroke-width="2"/>
+  <circle cx="800" cy="200" r="30" fill="none" stroke="#388e3c" stroke-width="2"/>
+  <text x="800" y="205" font-size="16" text-anchor="middle" font-weight="bold">q₄</text>
+  
+  <!-- Start arrow -->
+  <line x1="30" y1="200" x2="65" y2="200" stroke="#333" stroke-width="2" marker-end="url(#arrowhead)"/>
+  <text x="35" y="190" font-size="14" fill="#333">start</text>
+  
+  <!-- Transitions -->
+  <!-- q0 self-loop -->
+  <path d="M 90 165 Q 100 130 110 165" fill="none" stroke="#e91e63" stroke-width="2" marker-end="url(#arrowhead)"/>
+  <text x="100" y="125" font-size="12" text-anchor="middle" fill="#e91e63">a, Z₀/AZ₀</text>
+  <text x="100" y="140" font-size="12" text-anchor="middle" fill="#e91e63">a, A/AA</text>
+  
+  <!-- q0 to q1 -->
+  <line x1="135" y1="200" x2="245" y2="200" stroke="#ff6f00" stroke-width="2" marker-end="url(#arrowhead)"/>
+  <text x="190" y="190" font-size="12" text-anchor="middle" fill="#ff6f00">b, A/A</text>
+  
+  <!-- q1 self-loop -->
+  <path d="M 270 165 Q 280 130 290 165" fill="none" stroke="#7b1fa2" stroke-width="2" marker-end="url(#arrowhead)"/>
+  <text x="280" y="120" font-size="12" text-anchor="middle" fill="#7b1fa2">b, A/A</text>
+  
+  <!-- q1 to q2 -->
+  <line x1="315" y1="200" x2="425" y2="200" stroke="#0288d1" stroke-width="2" marker-end="url(#arrowhead)"/>
+  <text x="370" y="190" font-size="12" text-anchor="middle" fill="#0288d1">b, A/ε</text>
+  
+  <!-- q2 self-loop -->
+  <path d="M 450 165 Q 460 130 470 165" fill="none" stroke="#388e3c" stroke-width="2" marker-end="url(#arrowhead)"/>
+  <text x="460" y="120" font-size="12" text-anchor="middle" fill="#388e3c">b, A/ε</text>
+  
+  <!-- q2 to q3 -->
+  <line x1="495" y1="200" x2="605" y2="200" stroke="#d32f2f" stroke-width="2" marker-end="url(#arrowhead)"/>
+  <text x="550" y="190" font-size="12" text-anchor="middle" fill="#d32f2f">c, A/ε</text>
+  
+  <!-- q3 self-loop -->
+  <path d="M 630 165 Q 640 130 650 165" fill="none" stroke="#f57c00" stroke-width="2" marker-end="url(#arrowhead)"/>
+  <text x="640" y="120" font-size="12" text-anchor="middle" fill="#f57c00">c, A/ε</text>
+  
+  <!-- q3 to q4 -->
+  <line x1="675" y1="200" x2="765" y2="200" stroke="#5e35b1" stroke-width="2" marker-end="url(#arrowhead)"/>
+  <text x="720" y="190" font-size="12" text-anchor="middle" fill="#5e35b1">ε, Z₀/Z₀</text>
+  
+  <!-- Legend -->
+  <rect x="20" y="320" width="860" height="65" fill="#f5f5f5" stroke="#999" stroke-width="1" rx="5"/>
+  <text x="30" y="340" font-size="13" font-weight="bold" fill="#333">Working:</text>
+  <text x="30" y="358" font-size="11" fill="#555">1. Push each 'a' onto stack (q₀)</text>
+  <text x="30" y="373" font-size="11" fill="#555">2. Read n b's without popping (q₁) - ensures n ≥ 1</text>
+  <text x="450" y="358" font-size="11" fill="#555">3. Read m b's and pop m A's (q₂)</text>
+  <text x="450" y="373" font-size="11" fill="#555">4. Read m c's and pop m A's (q₃) → Accept (q₄)</text>
+</svg>

@@ -1,0 +1,169 @@
+.batman-logo-container {
+    position: relative;
+    width: 300px;
+    height: 180px;
+    margin: 40px;
+}
+ .oval-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 300px;
+    height: 180px;
+    background: #FDD900;
+    border-radius: 50% / 50%;
+    border: 8px solid #222;
+}
+
+ .oval-inner {
+    position: absolute;
+    top: 25px;
+    left: 21px;
+    width: 275px;
+    height: 150px;
+    background: #121001;
+    border-radius: 50% / 50%;
+    
+}
+
+ .oval-bottom {
+    position: absolute;
+    top: 120px;
+    left: 80px;
+    width: 25px;
+    height: 50px;
+    background: #FDD900;
+    border-radius: 50% / 45%;
+    transform: rotate(-45deg);
+    border: 9px solid #FDD900;
+    
+}
+
+.oval-bottom2 {
+    position: absolute;
+    top: 120px;
+    left: 115px;
+    width: 25px;
+    height: 50px;
+    background: #FDD900;
+    border-radius: 50% / 45%;
+    transform: rotate(-20deg);
+    border: 9px solid #FDD900;
+}
+
+ .oval-bottom3 {
+    position: absolute;
+    top: 120px;
+    left: 185px;
+    width: 28px;
+    height: 50px;
+    background: #FDD900;
+    border-radius: 50% / 45%;
+    transform: rotate(55deg);
+    border: 9px solid #FDD900;
+}
+
+.oval-bottom4 {
+    position: absolute;
+    top: 120px;
+    left: 158px;
+    width: 25px;
+    height: 50px;
+    background: #FDD900;
+    border-radius: 50% / 40%;
+    transform: rotate(20deg);
+    border: 8px solid #FDD900;
+}
+.oval-top {
+    position: absolute;
+    top: 20px;
+    left: 100px;
+    width: 35px;
+    height: 35px;
+    background: #FDD900;
+    border-radius: 50% / 45%;
+    transform: rotate(45deg);
+    border: 9px solid #FDD900;
+    
+}
+.oval-top2 {
+    position: absolute;
+    top: 20px;
+    left: 170px;
+    width: 35px;
+    height: 35px;
+    background: #FDD900;
+    border-radius: 50% / 45%;
+    transform: rotate(45deg);
+    border: 9px solid #FDD900;
+    
+}
+
+
+ .head {
+    position: absolute;
+    top: 35px;
+    left: 130px;
+    width: 35px;
+    height: 0px;
+    border-left: 15px solid transparent;
+    border-right: 15px solid transparent; 
+    border-bottom: 50px solid #121001 ;
+    
+
+}
+
+.oval-top4 {
+    position: absolute;
+    top: 10px;
+    left: 136px;
+    width: 35px;
+    height: 35px;
+    background: #FDD900;
+    border-radius: 50% / 45%;
+    border: 13px solid #FDD900;
+    
+}
+ .ears {
+    position: absolute;
+    top: 20px;
+    left: 144px;
+    width: 0;
+    height: 0;
+    border-left: 0px solid ;
+    border-right: 20px solid transparent; 
+    border-bottom: 27px solid #121001 ;
+    transform: rotate(10deg);
+}
+.ears2 {
+    position: absolute;
+    top: 20px;
+    left: 160px;
+    width: 0;
+    height: 0;
+    border-left: 20px solid transparent ;
+    border-right: 0px solid ; 
+    border-bottom: 27px solid #121001 ;
+    transform: rotate(-10deg);
+}
+
+/* .ears {
+    position: absolute;
+    top: 20px;
+    left: 144px;
+    width: 30px;
+    height: 18px;
+    background: #222;
+    border-radius: 50% / 50%;
+    border: 8px solid #222;
+    
+}
+ .ears2 {
+    position: absolute;
+    top: 20px;
+    left: 160px;
+    width: 0;
+    height: 0;
+    border: 10px solid;
+    
+}  */

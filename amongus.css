@@ -1,0 +1,7 @@
+.shadow {
+    width: 40px;
+    height: 10px;
+    background-color: #adadad;
+    border: solid 1px #adadad;
+    border-radius: 50%;
+}

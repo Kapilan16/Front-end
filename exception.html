@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exception</title>
+</head>
+
+<body>
+    <script>
+        try {
+            let value = prompt("Enter a number to divided by:");
+            let value2 = prompt("Enter a number to divide :");
+
+            value = parseInt(value);
+            value2 = parseInt(value2);
+
+            if (isNaN(value) || isNaN(value2)) {
+                throw new Error("Invalid input");
+            }
+            if (value2 === 0) {
+                throw new Error("Division by zero is not allowed");
+            }
+            if (!isFinite(value) || !isFinite(value2)) {
+                throw new Error("Infinity is not allowed");
+            }
+
+            const result = value / value2;
+
+            console.log(result);
+        } catch (error) {
+            console.error(error.message);
+        }
+    </script>
+</body>
+
+</html>

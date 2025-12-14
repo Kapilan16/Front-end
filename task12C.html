@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+</head>
+
+<body class>
+
+    <p>Hey Machaan Repeat</p>
+
+    <script>
+        try {
+            let colour = prompt("Enter a colour:");
+
+            const colourset = ["red", "blue", "green", "yellow"];
+
+            if (typeof colour !== "string" || !colourset.includes(colour.toLowerCase())) {
+                throw new Error("Invalid colour");
+            }
+
+            document.body.style.backgroundColor = colour.toLowerCase();
+
+        } catch (error) {
+            console.error(error.message);
+        }
+    </script>
+
+</body>
+</html>

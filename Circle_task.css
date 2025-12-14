@@ -1,0 +1,30 @@
+.circle{
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    background-color: aqua;
+    position: absolute;
+    filter:blur(10px);
+    animation-name: diagonalMove;
+    animation-duration: 5s;
+    animation-direction: alternate;
+    animation-iteration-count: infinite;
+    
+    
+    
+
+}
+@keyframes diagonalMove{
+    0%{
+        top:0;
+        left:0;
+    }
+    100%{
+        top:85%;
+        left:92%;
+        
+    }
+    
+    
+
+}
